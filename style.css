@@ -274,8 +274,22 @@ a {
     font-weight: 800;
     letter-spacing: -1px;
     color: var(--text-primary);
-    display: flex;
+    display: inline-flex;
     align-items: center;
+    justify-content: center;
+}
+
+.site-logo-image {
+    display: block;
+    width: auto;
+    max-width: 160px;
+    height: auto;
+    max-height: 48px;
+    object-fit: contain;
+}
+
+.main-header.scrolled .site-logo-image {
+    max-height: 40px;
 }
 
 .logo-accent {
@@ -1055,6 +1069,11 @@ section {
     .footer-container {
         grid-template-columns: 1fr;
         gap: 32px;
+    }
+
+    .site-logo-image {
+        max-width: 130px;
+        max-height: 40px;
     }
     
     /* Navigation menu burger responsive toggle */
