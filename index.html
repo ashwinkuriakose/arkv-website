@@ -1,21 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="ArkV: Shaping the future of Robotics and STEAM education directly to classrooms and communities globally. Transforming young minds from consumers to architects of technology.">
-    <meta name="keywords" content="Robotics, STEAM Education, Technology, Coding, Innovation, Science, Mathematics, Educational Robotics Labs">
+    <meta name="description"
+        content="ArkV: Shaping the future of Robotics and STEAM education directly to classrooms and communities globally. Transforming young minds from consumers to architects of technology.">
+    <meta name="keywords"
+        content="Robotics, STEAM Education, Technology, Coding, Innovation, Science, Mathematics, Educational Robotics Labs">
     <meta name="author" content="ArkV">
     <title>ArkV | Shaping the Future, One Mind at a Time</title>
-    
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
     <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <!-- Background Canvas for Particles -->
     <canvas id="particle-canvas"></canvas>
@@ -23,9 +29,19 @@
     <!-- Header Navigation -->
     <header class="main-header" id="main-header">
         <div class="container header-container">
-            <a href="#hero" class="logo" id="header-logo">
-                <span class="logo-accent">Ark</span>V
-            </a>
+            <div class="logo_div">
+
+                <a href="#hero" class="logo" id="header-logo">
+                    <div> <span class="logo-accent">Ark</span>V</div>
+                </a>
+                <p class="logo-ttt">Advanced Robotics & Knowledge Ventures.</p>
+            </div>
+
+
+
+            <!-- <a href="#hero" class="logo" id="header-logo" aria-label="ArkV home">
+                <img src="assets/logo.jpeg" alt="ArkV logo" class="site-logo-image">
+            </a> -->
             <nav class="nav-menu" id="nav-menu">
                 <a href="#about" class="nav-link">Who We Are</a>
                 <a href="#philosophy" class="nav-link">Philosophy</a>
@@ -47,8 +63,10 @@
             <div class="container hero-container">
                 <div class="hero-content reveal">
                     <div class="tagline-badge">Shaping the Future</div>
-                    <h1 class="hero-title">Shaping the Future, <br><span class="gradient-text">One Mind at a Time</span></h1>
-                    <p class="hero-lead">We bridge the gap between imagination and engineering, bringing world-class Robotics and STEAM education directly to classrooms and communities across the globe.</p>
+                    <h1 class="hero-title">Shaping the Future, <br><span class="gradient-text">One Mind at a Time</span>
+                    </h1>
+                    <p class="hero-lead">We bridge the gap between imagination and engineering, bringing world-class
+                        Robotics and STEAM education directly to classrooms and communities across the globe.</p>
                     <div class="hero-actions">
                         <a href="#services" class="btn btn-primary" id="hero-primary-action">Explore What We Do</a>
                         <a href="#contact" class="btn btn-secondary" id="hero-secondary-action">Join the Movement</a>
@@ -58,7 +76,9 @@
                     <div class="glow-orb main-glow"></div>
                     <div class="glow-orb sub-glow"></div>
                     <div class="floating-wrapper">
-                        <img src="assets/hero-visual.png" alt="Futuristic robotics inside a glass sphere showing mechanical engineering and digital networks" class="hero-img img-interactive" id="hero-artwork">
+                        <img src="assets/hero-visual.png"
+                            alt="Futuristic robotics inside a glass sphere showing mechanical engineering and digital networks"
+                            class="hero-img img-interactive" id="hero-artwork">
                     </div>
                 </div>
             </div>
@@ -76,25 +96,35 @@
                     <div class="glass-card mission-card reveal" id="mission-card-element">
                         <div class="card-glow"></div>
                         <div class="icon-wrapper primary-glow">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 0 1-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 0 0 6.16-12.12A14.98 14.98 0 0 0 9.59 2.5a14.98 14.98 0 0 0-6.16 12.12c0 2.29.5 4.46 1.41 6.42l.33.68c.07.13.23.18.36.1l.66-.4a14.98 14.98 0 0 0 3.83-6.42m8.96-8.15a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z" />
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M15.59 14.37a6 6 0 0 1-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 0 0 6.16-12.12A14.98 14.98 0 0 0 9.59 2.5a14.98 14.98 0 0 0-6.16 12.12c0 2.29.5 4.46 1.41 6.42l.33.68c.07.13.23.18.36.1l.66-.4a14.98 14.98 0 0 0 3.83-6.42m8.96-8.15a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z" />
                             </svg>
                         </div>
                         <h3>Our Mission</h3>
-                        <p>To empower the next generation of global innovators by making world-class robotics and STEAM education accessible, immersive, and deeply human. We bridge the gap between imagination and engineering, equipping students with the critical thinking, technical agility, and creative confidence to solve tomorrow's challenges.</p>
+                        <p>To empower the next generation of global innovators by making world-class robotics and STEAM
+                            education accessible, immersive, and deeply human. We bridge the gap between imagination and
+                            engineering, equipping students with the critical thinking, technical agility, and creative
+                            confidence to solve tomorrow's challenges.</p>
                     </div>
 
                     <!-- Vision Card -->
                     <div class="glass-card mission-card reveal" id="vision-card-element">
                         <div class="card-glow"></div>
                         <div class="icon-wrapper secondary-glow">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z" />
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-6 h-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z" />
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
                             </svg>
                         </div>
                         <h3>Our Vision</h3>
-                        <p>To build a borderless world where every young mind—regardless of geography—has the tools, inspiration, and mentorship to transform bold ideas into reality, shaping a smarter, more inclusive future through technology.</p>
+                        <p>To build a borderless world where every young mind—regardless of geography—has the tools,
+                            inspiration, and mentorship to transform bold ideas into reality, shaping a smarter, more
+                            inclusive future through technology.</p>
                     </div>
                 </div>
             </div>
@@ -107,47 +137,62 @@
                     <div class="philosophy-intro reveal">
                         <div class="tagline-badge">Who We Are</div>
                         <h2>Technology with a <span class="gradient-text">Human Heart</span></h2>
-                        <p class="lead-text">At ArkV, we believe that the future isn't something we just walk into—it’s something we build. We are a passionate collective of educators, engineers, and dreamers dedicated to transforming how young minds interact with technology.</p>
-                        <p>In a world dominated by screens and algorithms, it’s easy to lose sight of the human element. At ArkV, technology is never the final destination—it’s the ultimate canvas for human creativity. We don’t just teach students how to code or build circuits; we teach them how to question, how to fail forward, and how to create solutions for a world that hasn't even been imagined yet.</p>
+                        <p class="lead-text">At ArkV, we believe that the future isn't something we just walk into—it’s
+                            something we build. We are a passionate collective of educators, engineers, and dreamers
+                            dedicated to transforming how young minds interact with technology.</p>
+                        <p>In a world dominated by screens and algorithms, it’s easy to lose sight of the human element.
+                            At ArkV, technology is never the final destination—it’s the ultimate canvas for human
+                            creativity. We don’t just teach students how to code or build circuits; we teach them how to
+                            question, how to fail forward, and how to create solutions for a world that hasn't even been
+                            imagined yet.</p>
                     </div>
-                    
+
                     <div class="philosophy-cards-container">
                         <!-- Philosophy 1 -->
                         <div class="glass-card philosophy-card reveal" id="phil-1">
                             <div class="phil-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 5.25h.008v.008H12v-.008Z" />
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 5.25h.008v.008H12v-.008Z" />
                                 </svg>
                             </div>
                             <div class="phil-text">
                                 <h3>Curiosity First</h3>
-                                <p>We foster a culture where asking "Why?" is celebrated more than getting the right answer.</p>
+                                <p>We foster a culture where asking "Why?" is celebrated more than getting the right
+                                    answer.</p>
                             </div>
                         </div>
 
                         <!-- Philosophy 2 -->
                         <div class="glass-card philosophy-card reveal" id="phil-2">
                             <div class="phil-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.67 2.67 0 0 0 21 17.25l-5.83-5.83m-3.75 3.75-.25-.25m-3.75-3.75L1.75 5.5A2.67 2.67 0 0 1 5.5 1.75l5.83 5.83m-3.75 3.75.25.25m3.75-3.75c1.03-1.03 2.52-1.37 3.82-.96l.4.12A12.07 12.07 0 0 0 12 11.5a12.07 12.07 0 0 0-3.5-2.07l-.4-.12c-1.3-.41-2.79-.07-3.82.96l-2.03 2.03a1.5 1.5 0 0 0 0 2.12l2.03 2.03c1.03 1.03 2.52 1.37 3.82.96l.4-.12A12.07 12.07 0 0 0 12 12.5a12.07 12.07 0 0 0 3.5 2.07l.4.12c1.3.41 2.79.07 3.82-.96l2.03-2.03a1.5 1.5 0 0 0 0-2.12l-2.03-2.03a2.67 2.67 0 0 0-3.82 0L12 11.5" />
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M11.42 15.17 17.25 21A2.67 2.67 0 0 0 21 17.25l-5.83-5.83m-3.75 3.75-.25-.25m-3.75-3.75L1.75 5.5A2.67 2.67 0 0 1 5.5 1.75l5.83 5.83m-3.75 3.75.25.25m3.75-3.75c1.03-1.03 2.52-1.37 3.82-.96l.4.12A12.07 12.07 0 0 0 12 11.5a12.07 12.07 0 0 0-3.5-2.07l-.4-.12c-1.3-.41-2.79-.07-3.82.96l-2.03 2.03a1.5 1.5 0 0 0 0 2.12l2.03 2.03c1.03 1.03 2.52 1.37 3.82.96l.4-.12A12.07 12.07 0 0 0 12 12.5a12.07 12.07 0 0 0 3.5 2.07l.4.12c1.3.41 2.79.07 3.82-.96l2.03-2.03a1.5 1.5 0 0 0 0-2.12l-2.03-2.03a2.67 2.67 0 0 0-3.82 0L12 11.5" />
                                 </svg>
                             </div>
                             <div class="phil-text">
                                 <h3>Hands-On, Minds-On</h3>
-                                <p>True understanding happens when theory meets metal, code, and wires. Our programs get hands dirty and minds racing.</p>
+                                <p>True understanding happens when theory meets metal, code, and wires. Our programs get
+                                    hands dirty and minds racing.</p>
                             </div>
                         </div>
 
                         <!-- Philosophy 3 -->
                         <div class="glass-card philosophy-card reveal" id="phil-3">
                             <div class="phil-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 0 1 3 12c0-.778.099-1.533.284-2.253" />
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 0 1 3 12c0-.778.099-1.533.284-2.253" />
                                 </svg>
                             </div>
                             <div class="phil-text">
                                 <h3>Global Perspective</h3>
-                                <p>Innovation knows no borders. Our curriculum equips students everywhere with the adaptable skill sets to thrive globally.</p>
+                                <p>Innovation knows no borders. Our curriculum equips students everywhere with the
+                                    adaptable skill sets to thrive globally.</p>
                             </div>
                         </div>
                     </div>
@@ -161,43 +206,55 @@
                 <div class="section-header text-center reveal">
                     <div class="tagline-badge">What We Do</div>
                     <h2 class="section-title">Enabling <span class="gradient-text-alt">Next-Gen Education</span></h2>
-                    <p class="section-subtitle">We design ecosystems that make learning tech interactive, immersive, and highly impactful.</p>
+                    <p class="section-subtitle">We design ecosystems that make learning tech interactive, immersive, and
+                        highly impactful.</p>
                 </div>
-                
+
                 <div class="services-grid">
                     <!-- Service 1 -->
                     <div class="service-card glass-card reveal" id="service-1">
                         <div class="service-image-container">
-                            <img src="assets/robotics-lab.png" alt="Futuristic Robotics Lab by ArkV" class="service-img img-interactive">
+                            <img src="assets/robotics-lab.png" alt="Futuristic Robotics Lab by ArkV"
+                                class="service-img img-interactive">
                         </div>
                         <div class="service-body">
                             <div class="service-number">01</div>
                             <h3>Next-Gen Robotics Labs</h3>
-                            <p>We help educational institutions transition from traditional classrooms to dynamic innovation hubs. From modular robotics kits to advanced hardware integration, we set up end-to-end labs that inspire awe and curiosity the moment students walk in.</p>
+                            <p>We help educational institutions transition from traditional classrooms to dynamic
+                                innovation hubs. From modular robotics kits to advanced hardware integration, we set up
+                                end-to-end labs that inspire awe and curiosity the moment students walk in.</p>
                         </div>
                     </div>
 
                     <!-- Service 2 -->
                     <div class="service-card glass-card reveal" id="service-2">
                         <div class="service-image-container">
-                            <img src="assets/steam-curriculum.png" alt="Creative abstract illustration representing Immersive STEAM Curriculum" class="service-img img-interactive">
+                            <img src="assets/steam-curriculum.png"
+                                alt="Creative abstract illustration representing Immersive STEAM Curriculum"
+                                class="service-img img-interactive">
                         </div>
                         <div class="service-body">
                             <div class="service-number">02</div>
                             <h3>Immersive STEAM Curriculums</h3>
-                            <p>Our programs seamlessly blend technical rigor with artistic design thinking. We empower students to connect the dots between art and engineering, proving that the most powerful innovations require both logic and imagination.</p>
+                            <p>Our programs seamlessly blend technical rigor with artistic design thinking. We empower
+                                students to connect the dots between art and engineering, proving that the most powerful
+                                innovations require both logic and imagination.</p>
                         </div>
                     </div>
 
                     <!-- Service 3 -->
                     <div class="service-card glass-card reveal" id="service-3">
                         <div class="service-image-container">
-                            <img src="assets/global-pathways.png" alt="Holographic network representing Global Collaborations" class="service-img img-interactive">
+                            <img src="assets/global-pathways.png"
+                                alt="Holographic network representing Global Collaborations"
+                                class="service-img img-interactive">
                         </div>
                         <div class="service-body">
                             <div class="service-number">03</div>
                             <h3>Global Collaborations & Pathways</h3>
-                            <p>By connecting schools, colleges, and young innovators across international networks—from vibrant tech hubs to historic academic centers—we create cross-cultural exchange programs that prepare students to lead on a global stage.</p>
+                            <p>By connecting schools, colleges, and young innovators across international networks—from
+                                vibrant tech hubs to historic academic centers—we create cross-cultural exchange
+                                programs that prepare students to lead on a global stage.</p>
                         </div>
                     </div>
                 </div>
@@ -215,49 +272,57 @@
                         <div class="stacked-card card-front">
                             <div class="tagline-badge">Architects vs Consumers</div>
                             <h3>Redefine Learning</h3>
-                            <p>The traditional classroom model was built for a different century. Today’s learners need agility, resilience, and a deep-seated confidence in their ability to shape reality.</p>
+                            <p>The traditional classroom model was built for a different century. Today’s learners need
+                                agility, resilience, and a deep-seated confidence in their ability to shape reality.</p>
                             <div class="quote-signature">— The ArkV Team</div>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="why-text reveal">
                     <div class="tagline-badge">Why ArkV?</div>
                     <h2>Adopt a Movement, <br><span class="gradient-text">Not Just a Curriculum</span></h2>
-                    <p class="lead-text">When you partner with ArkV, you are joining a global movement to redefine education.</p>
-                    
+                    <p class="lead-text">When you partner with ArkV, you are joining a global movement to redefine
+                        education.</p>
+
                     <ul class="why-checklist">
                         <li>
                             <div class="check-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor" class="w-6 h-6">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
                                 </svg>
                             </div>
                             <div class="check-content">
                                 <strong>Agility & Resilience</strong>
-                                <p>We teach students how to fail forward and embrace technical challenges as opportunities.</p>
+                                <p>We teach students how to fail forward and embrace technical challenges as
+                                    opportunities.</p>
                             </div>
                         </li>
                         <li>
                             <div class="check-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor" class="w-6 h-6">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
                                 </svg>
                             </div>
                             <div class="check-content">
                                 <strong>Active Creators</strong>
-                                <p>We give the next generation the tools to stop being consumers of technology and start becoming its architects.</p>
+                                <p>We give the next generation the tools to stop being consumers of technology and start
+                                    becoming its architects.</p>
                             </div>
                         </li>
                         <li>
                             <div class="check-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor" class="w-6 h-6">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
                                 </svg>
                             </div>
                             <div class="check-content">
                                 <strong>Seamless Integration</strong>
-                                <p>End-to-end support for educational labs, including customized hardware kits and international standard curriculums.</p>
+                                <p>End-to-end support for educational labs, including customized hardware kits and
+                                    international standard curriculums.</p>
                             </div>
                         </li>
                     </ul>
@@ -271,33 +336,35 @@
                 <div class="contact-left reveal">
                     <div class="tagline-badge">Join the Movement</div>
                     <h2>Ready to <span class="gradient-text-alt">Invent the Future</span> with us?</h2>
-                    
+
                     <blockquote class="cta-blockquote">
                         <p class="quote-body">"The best way to predict the future is to invent it."</p>
                         <cite class="quote-author">— Alan Kay</cite>
                     </blockquote>
-                    
+
                     <div class="contact-info">
-                        <p class="lead-text">Whether you are an educator looking to revolutionize your school's tech lab, an institution seeking global partnerships, or a parent wanting to spark a lifelong passion for learning—let’s build together.</p>
+                        <p class="lead-text">Whether you are an educator looking to revolutionize your school's tech
+                            lab, an institution seeking global partnerships, or a parent wanting to spark a lifelong
+                            passion for learning—let’s build together.</p>
                     </div>
                 </div>
-                
+
                 <div class="contact-right reveal" id="form-container">
                     <div class="glass-card contact-form-card">
                         <div class="card-glow"></div>
                         <h3>Get In Touch</h3>
-                        
+
                         <form id="arkv-contact-form" class="contact-form">
                             <div class="form-group">
                                 <label for="form-name">Name</label>
                                 <input type="text" id="form-name" name="name" required placeholder="Your full name">
                             </div>
-                            
+
                             <div class="form-group">
                                 <label for="form-email">Email Address</label>
                                 <input type="email" id="form-email" name="email" required placeholder="you@example.com">
                             </div>
-                            
+
                             <div class="form-group">
                                 <label for="form-role">I am a...</label>
                                 <select id="form-role" name="role" required>
@@ -308,23 +375,28 @@
                                     <option value="Dreamer / Other">Dreamer / Other</option>
                                 </select>
                             </div>
-                            
+
                             <div class="form-group">
                                 <label for="form-message">Message</label>
-                                <textarea id="form-message" name="message" rows="4" required placeholder="Tell us how we can build the future together..."></textarea>
+                                <textarea id="form-message" name="message" rows="4" required
+                                    placeholder="Tell us how we can build the future together..."></textarea>
                             </div>
-                            
-                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">Send Message</button>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">Send
+                                Message</button>
                         </form>
-                        
+
                         <div class="success-message" id="success-message">
                             <div class="success-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-12 h-12">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                                    stroke="currentColor" class="w-12 h-12">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
                                 </svg>
                             </div>
                             <h3>Thank You!</h3>
-                            <p>Your message has been sent successfully. The ArkV team will get in touch with you shortly to invent the future together!</p>
+                            <p>Your message has been sent successfully. The ArkV team will get in touch with you shortly
+                                to invent the future together!</p>
                             <button class="btn btn-outline btn-sm" id="reset-form-btn">Send Another Message</button>
                         </div>
                     </div>
@@ -337,12 +409,12 @@
     <footer class="main-footer">
         <div class="container footer-container">
             <div class="footer-brand">
-                <a href="#hero" class="logo">
-                    <span class="logo-accent">Ark</span>V
+                <a href="#hero" class="logo" aria-label="ArkV home">
+                    <img src="assets/logo.jpeg" alt="ArkV logo" class="site-logo-image">
                 </a>
                 <p>Shaping the Future, One Mind at a Time.</p>
             </div>
-            
+
             <div class="footer-links">
                 <h4>Quick Links</h4>
                 <ul>
@@ -352,18 +424,20 @@
                     <li><a href="#why-arkv">Why ArkV</a></li>
                 </ul>
             </div>
-            
+
             <div class="footer-social">
                 <h4>Connect With Us</h4>
                 <div class="social-icons">
                     <a href="#" aria-label="LinkedIn">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
-                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
                         </svg>
                     </a>
                     <a href="#" aria-label="Twitter">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
-                            <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            <path
+                                d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
                         </svg>
                     </a>
                 </div>
@@ -377,4 +451,5 @@
     <!-- JavaScript -->
     <script src="script.js"></script>
 </body>
+
 </html>
